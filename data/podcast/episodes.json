@@ -1,6 +1,18 @@
 {
-  "synced": "2026-12-03T07:22:09.790Z",
+  "synced": "2026-12-09T17:24:39.327Z",
   "episodes": [
+    {
+      "guid": "6f86f7c2-96d2-44f7-89a2-c32213975ebb",
+      "slug": "worse-than-the-dot-com-bubble-inside-the-3-trillion-hidden-ai-debt-trap",
+      "title": "Worse Than the Dot-Com Bubble? Inside the $3 Trillion Hidden AI Debt Trap",
+      "episode": 12,
+      "published": "2026-12-09T17:23:52.000Z",
+      "duration": 938,
+      "transcript": "https://hosting-media.riverside.com/media/podcasts/1212bd88-4ef7-467f-9789-b553a152dabd/episodes/6f86f7c2-96d2-44f7-89a2-c32213975ebb/transcripts/438eebac-a63c-4155-abb9-4e365eb04c5a.txt",
+      "transcriptFile": "transcripts/ep12-worse-than-the-dot-com-bubble-inside-the-3-trillion-hidden-ai-debt-trap.txt",
+      "audio": "https://api.riverside.com/hosting-analytics/media/9d3c8e50a538479779490a88a8ba81bcc042ca29eb86b58f06831d47d96c8440/eyJlcGlzb2RlSWQiOiI2Zjg2ZjdjMi05NmQyLTQ0ZjctODlhMi1jMzIyMTM5NzVlYmIiLCJwb2RjYXN0SWQiOiIxMjEyYmQ4OC00ZWY3LTQ2N2YtOTc4OS1iNTUzYTE1MmRhYmQiLCJhY2NvdW50SWQiOiI2YWIyYzhkN2U0NTRjZGFmYjEyNzRjMTgiLCJwYXRoIjoibWVkaWEvY2xpcHMvNmIxOThkZDQ0NWVjMjE2YjZjZWMzM2ViL2JvYmJ5LWhpY2tzcy1zdHVkaW8taWJ4Z2QtMjAyNi0xMi05X18xNy0yMC0yMC5tcDMifQ==.mp3",
+      "peaksFile": "peaks/ep12-worse-than-the-dot-com-bubble-inside-the-3-trillion-hidden-ai-debt-trap.json"
+    },
     {
       "guid": "db867ab3-51ff-475c-9079-7264fafb6b60",
       "slug": "why-a-6-billion-bank-just-collapsed-over-thanksgiving",
