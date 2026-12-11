@@ -1,7 +1,7 @@
 name: Refresh data
 
 # Every hour: rebuild the tools data (FRED, Treasury, Yahoo Finance, gold-api.com, multpl.com; no API keys)
-# and mirror the podcast feed (Riverside RSS), then commit what changed. The Advantage Gold website reads
+# and mirror the podcast feed (Riverside RSS, plus the video episodes in Wistia's Podcast folder), then commit what changed. The Advantage Gold website reads
 # these files straight from this repository, so nothing else has to be rebuilt.
 # A source that is down leaves its file as it was; the run then shows red so someone looks.
 
@@ -39,6 +39,9 @@ jobs:
         run: |
           command -v ffmpeg >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
           node scripts/podcast-sync.mjs
+        env:
+          # read only key for the Advantage Gold Wistia account: lists the "Podcast" folder so video episodes appear on their own
+          WISTIA_API_TOKEN: ${{ secrets.WISTIA_API_TOKEN }}
       - name: Commit what changed
         run: |
           git config user.name "github-actions[bot]"
