@@ -1,6 +1,20 @@
 {
-  "synced": "2026-12-11T19:13:43.996Z",
+  "synced": "2026-12-14T21:24:10.756Z",
   "episodes": [
+    {
+      "guid": "7cac6d0f-ccb8-487d-be56-298d8e1fde03",
+      "slug": "cbdcs-currency-resets-the-1-trillion-debt-trap",
+      "title": "CBDCs, Currency Resets & the $1 Trillion Debt Trap",
+      "episode": 13,
+      "published": "2026-12-14T20:30:15.000Z",
+      "duration": 815,
+      "transcript": "https://hosting-media.riverside.com/media/podcasts/1212bd88-4ef7-467f-9789-b553a152dabd/episodes/7cac6d0f-ccb8-487d-be56-298d8e1fde03/transcripts/38c48f53-7c5d-4959-a144-1febf1855257.txt",
+      "transcriptFile": "transcripts/ep13-cbdcs-currency-resets-the-1-trillion-debt-trap.txt",
+      "audio": "https://api.riverside.com/hosting-analytics/media/12bafca468809ab3b03b4ba4a0385965b79e092591515785d2796ece13d9e9e5/eyJlcGlzb2RlSWQiOiI3Y2FjNmQwZi1jY2I4LTQ4N2QtYmU1Ni0yOThkOGUxZmRlMDMiLCJwb2RjYXN0SWQiOiIxMjEyYmQ4OC00ZWY3LTQ2N2YtOTc4OS1iNTUzYTE1MmRhYmQiLCJhY2NvdW50SWQiOiI2YWIyYzhkN2U0NTRjZGFmYjEyNzRjMTgiLCJwYXRoIjoibWVkaWEvY2xpcHMvNmIyMDUxNTg3MzZiNDhmODE1NjM5OGE3L2JvYmJ5LWhpY2tzcy1zdHVkaW8taWJ4Z2QtMjAyNi0xMi0xNF9fMjAtMjgtOC5tcDMifQ==.mp3",
+      "peaksFile": "peaks/ep13-cbdcs-currency-resets-the-1-trillion-debt-trap.json",
+      "video": "",
+      "videoPoster": ""
+    },
     {
       "guid": "6f86f7c2-96d2-44f7-89a2-c32213975ebb",
       "slug": "worse-than-the-dot-com-bubble-inside-the-3-trillion-hidden-ai-debt-trap",
