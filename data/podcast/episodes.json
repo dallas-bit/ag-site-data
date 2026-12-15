@@ -1,5 +1,5 @@
 {
-  "synced": "2026-12-14T21:24:10.756Z",
+  "synced": "2026-12-15T17:53:55.715Z",
   "episodes": [
     {
       "guid": "7cac6d0f-ccb8-487d-be56-298d8e1fde03",
@@ -13,6 +13,7 @@
       "audio": "https://api.riverside.com/hosting-analytics/media/12bafca468809ab3b03b4ba4a0385965b79e092591515785d2796ece13d9e9e5/eyJlcGlzb2RlSWQiOiI3Y2FjNmQwZi1jY2I4LTQ4N2QtYmU1Ni0yOThkOGUxZmRlMDMiLCJwb2RjYXN0SWQiOiIxMjEyYmQ4OC00ZWY3LTQ2N2YtOTc4OS1iNTUzYTE1MmRhYmQiLCJhY2NvdW50SWQiOiI2YWIyYzhkN2U0NTRjZGFmYjEyNzRjMTgiLCJwYXRoIjoibWVkaWEvY2xpcHMvNmIyMDUxNTg3MzZiNDhmODE1NjM5OGE3L2JvYmJ5LWhpY2tzcy1zdHVkaW8taWJ4Z2QtMjAyNi0xMi0xNF9fMjAtMjgtOC5tcDMifQ==.mp3",
       "peaksFile": "peaks/ep13-cbdcs-currency-resets-the-1-trillion-debt-trap.json",
       "video": "",
+      "videoHost": "",
       "videoPoster": ""
     },
     {
@@ -27,6 +28,7 @@
       "audio": "https://api.riverside.com/hosting-analytics/media/9d3c8e50a538479779490a88a8ba81bcc042ca29eb86b58f06831d47d96c8440/eyJlcGlzb2RlSWQiOiI2Zjg2ZjdjMi05NmQyLTQ0ZjctODlhMi1jMzIyMTM5NzVlYmIiLCJwb2RjYXN0SWQiOiIxMjEyYmQ4OC00ZWY3LTQ2N2YtOTc4OS1iNTUzYTE1MmRhYmQiLCJhY2NvdW50SWQiOiI2YWIyYzhkN2U0NTRjZGFmYjEyNzRjMTgiLCJwYXRoIjoibWVkaWEvY2xpcHMvNmIxOThkZDQ0NWVjMjE2YjZjZWMzM2ViL2JvYmJ5LWhpY2tzcy1zdHVkaW8taWJ4Z2QtMjAyNi0xMi05X18xNy0yMC0yMC5tcDMifQ==.mp3",
       "peaksFile": "peaks/ep12-worse-than-the-dot-com-bubble-inside-the-3-trillion-hidden-ai-debt-trap.json",
       "video": "y4lpvewg6v",
+      "videoHost": "wistia",
       "videoPoster": "video/ep12-y4lpvewg6v.jpg"
     },
     {
@@ -41,6 +43,7 @@
       "audio": "https://api.riverside.com/hosting-analytics/media/b3ceb3c2a40513fc548be6c315360c0735245bf3f9e3fc581e592d407897c7ec/eyJlcGlzb2RlSWQiOiJkYjg2N2FiMy01MWZmLTQ3NWMtOTA3OS03MjY0ZmFmYjZiNjAiLCJwb2RjYXN0SWQiOiIxMjEyYmQ4OC00ZWY3LTQ2N2YtOTc4OS1iNTUzYTE1MmRhYmQiLCJhY2NvdW50SWQiOiI2YWIyYzhkN2U0NTRjZGFmYjEyNzRjMTgiLCJwYXRoIjoibWVkaWEvY2xpcHMvNmIxMDg2ZjI2MWI5Y2Y3ZGVlMmEwYmZlL2JvYmJ5LWhpY2tzcy1zdHVkaW8taWJ4Z2QtMjAyNi0xMi0yX18yMS0wLTM0Lm1wMyJ9.mp3",
       "peaksFile": "peaks/ep11-why-a-6-billion-bank-just-collapsed-over-thanksgiving.json",
       "video": "",
+      "videoHost": "",
       "videoPoster": ""
     },
     {
@@ -55,6 +58,7 @@
       "audio": "https://api.riverside.com/hosting-analytics/media/4fe4d60b233f968aaaf433087ec4f50597d2223d226969505f8a056debbe17e5/eyJlcGlzb2RlSWQiOiIxOGIwYjBlZC01YzMwLTQ2ODgtYjQxYS02NTdhMTNhMDNkZTIiLCJwb2RjYXN0SWQiOiIxMjEyYmQ4OC00ZWY3LTQ2N2YtOTc4OS1iNTUzYTE1MmRhYmQiLCJhY2NvdW50SWQiOiI2YWIyYzhkN2U0NTRjZGFmYjEyNzRjMTgiLCJwYXRoIjoibWVkaWEvY2xpcHMvNmIwNWZhYmYwYWZkNmYwMjc0NTk5ZTkyL2JvYmJ5LWhpY2tzcy1zdHVkaW8taWJ4Z2QtMjAyNi0xMS0yNF9fMjAtNTktNDMubXAzIn0=.mp3",
       "peaksFile": "peaks/ep10-who-legally-owns-your-stocks-and-bank-balance.json",
       "video": "",
+      "videoHost": "",
       "videoPoster": ""
     },
     {
@@ -69,6 +73,7 @@
       "audio": "https://api.riverside.com/hosting-analytics/media/3027fdbd13b2cd419a4bc4acbc027bbf41230cbc4169f72aeb36b50c489c87a4/eyJlcGlzb2RlSWQiOiJjODIxOGVkNi0wZGQ2LTQzNzUtOGVhOC05NjM0N2QxYWVkZTkiLCJwb2RjYXN0SWQiOiIxMjEyYmQ4OC00ZWY3LTQ2N2YtOTc4OS1iNTUzYTE1MmRhYmQiLCJhY2NvdW50SWQiOiI2YWIyYzhkN2U0NTRjZGFmYjEyNzRjMTgiLCJwYXRoIjoibWVkaWEvY2xpcHMvNmFmZGYxYmIxMjZkM2RjNDBkZWExYjdjL2JvYmJ5LWhpY2tzcy1zdHVkaW8taWJ4Z2QtMjAyNi0xMS0xOF9fMTgtNDMtNy5tcDMifQ==.mp3",
       "peaksFile": "peaks/ep09-you-own-nothing-how-banks-the-government-can-freeze-your-wealth-overnight.json",
       "video": "",
+      "videoHost": "",
       "videoPoster": ""
     },
     {
@@ -83,6 +88,7 @@
       "audio": "https://api.riverside.com/hosting-analytics/media/022544dddcfce1dcd592264b7fd4b2a3a6992ae4089490add3b4307c5a93dfa7/eyJlcGlzb2RlSWQiOiI0NmM1Mzg5My05ZTQxLTQxNDctYTdmMS1lYTIxNGZhOTU1ZjciLCJwb2RjYXN0SWQiOiIxMjEyYmQ4OC00ZWY3LTQ2N2YtOTc4OS1iNTUzYTE1MmRhYmQiLCJhY2NvdW50SWQiOiI2YWIyYzhkN2U0NTRjZGFmYjEyNzRjMTgiLCJwYXRoIjoibWVkaWEvY2xpcHMvNmFmNGQ4NzNkYjY1OTA0NzFiODRiY2ZkL2JvYmJ5LWhpY2tzcy1zdHVkaW8taWJ4Z2QtMjAyNi0xMS0xMV9fMjEtNC01MS5tcDMifQ==.mp3",
       "peaksFile": "peaks/ep08-could-a-blue-wave-burst-the-ai-bubble-and-send-gold-soaring.json",
       "video": "",
+      "videoHost": "",
       "videoPoster": ""
     },
     {
@@ -97,6 +103,7 @@
       "audio": "https://api.riverside.com/hosting-analytics/media/ee8b17e60c5ad7488f8344abcb6e034f18009e26b173b225644801564e3e2a71/eyJlcGlzb2RlSWQiOiI5MDIxMjM0ZS04NzljLTQzMTMtYTU3OC02OWFkYzg0NDY2ZmIiLCJwb2RjYXN0SWQiOiIxMjEyYmQ4OC00ZWY3LTQ2N2YtOTc4OS1iNTUzYTE1MmRhYmQiLCJhY2NvdW50SWQiOiI2YWIyYzhkN2U0NTRjZGFmYjEyNzRjMTgiLCJwYXRoIjoibWVkaWEvY2xpcHMvNmFlZTJjOTUzNGU4NjMzMDlmOGRlZThiL2JvYmJ5LWhpY2tzcy1zdHVkaW8taWJ4Z2QtMjAyNi0xMS02X18xOS0zNy01Ny5tcDMifQ==.mp3",
       "peaksFile": "peaks/ep07-paraguay-s-banking-crisis-could-america-be-next.json",
       "video": "",
+      "videoHost": "",
       "videoPoster": ""
     },
     {
@@ -111,6 +118,7 @@
       "audio": "https://api.riverside.com/hosting-analytics/media/edcde79494ec9b412e914a539dc7928d9597f678209425c827eb00992dcdb170/eyJlcGlzb2RlSWQiOiJjYWNjZGRmZC0zMzEyLTRiN2YtOTA1MS1mMTIyZGM0YTczOWMiLCJwb2RjYXN0SWQiOiIxMjEyYmQ4OC00ZWY3LTQ2N2YtOTc4OS1iNTUzYTE1MmRhYmQiLCJhY2NvdW50SWQiOiI2YWIyYzhkN2U0NTRjZGFmYjEyNzRjMTgiLCJwYXRoIjoibWVkaWEvY2xpcHMvNmFlYjlmYWYyZmZlMWYyYTZmN2JiOWQ4L2JvYmJ5LWhpY2tzcy1zdHVkaW8taWJ4Z2QtMjAyNi0xMS00X18yMS0xMi0xNS5tcDMifQ==.mp3",
       "peaksFile": "peaks/ep06-america-s-debt-crisis-is-bigger-than-most-investors-realize.json",
       "video": "",
+      "videoHost": "",
       "videoPoster": ""
     },
     {
@@ -125,6 +133,7 @@
       "audio": "https://api.riverside.com/hosting-analytics/media/434e6e4bb6baf59ef0ce78e905d6f1d78249747c24004c6ee8929d59d942e800/eyJlcGlzb2RlSWQiOiJjZGVmOTA2Yi1jZWNjLTQwYzAtOWQ0Yi1iYzdlY2RjMjBlMzkiLCJwb2RjYXN0SWQiOiIxMjEyYmQ4OC00ZWY3LTQ2N2YtOTc4OS1iNTUzYTE1MmRhYmQiLCJhY2NvdW50SWQiOiI2YWIyYzhkN2U0NTRjZGFmYjEyNzRjMTgiLCJwYXRoIjoibWVkaWEvY2xpcHMvNmFlMjQxZWJhMzk2NjU1NWQ4N2VjNDM4L2JvYmJ5LWhpY2tzcy1zdHVkaW8taWJ4Z2QtMjAyNi0xMC0yOF9fMTgtNDEtNDcubXAzIn0=.mp3",
       "peaksFile": "peaks/ep05-could-an-ai-meltdown-devastate-your-retirement-savings.json",
       "video": "",
+      "videoHost": "",
       "videoPoster": ""
     },
     {
@@ -139,6 +148,7 @@
       "audio": "https://api.riverside.com/hosting-analytics/media/5cf4089d180cfcc1fb1072d87452310e9f2dac19ad90a2e144afe739d40748f1/eyJlcGlzb2RlSWQiOiIyNGU0YmI4OS05MzRkLTRiYmMtOWEyMy04MzIyYzc3MmQ4NTAiLCJwb2RjYXN0SWQiOiIxMjEyYmQ4OC00ZWY3LTQ2N2YtOTc4OS1iNTUzYTE1MmRhYmQiLCJhY2NvdW50SWQiOiI2YWIyYzhkN2U0NTRjZGFmYjEyNzRjMTgiLCJwYXRoIjoibWVkaWEvY2xpcHMvNmFkOTIzZTVmNTQ1ZWVjZjM2MjBhNjk2L2JvYmJ5LWhpY2tzcy1zdHVkaW8taWJ4Z2QtMjAyNi0xMC0yMV9fMjAtNDMtMTcubXAzIn0=.mp3",
       "peaksFile": "peaks/ep04-could-gold-reach-46-000-the-shocking-math-explained.json",
       "video": "",
+      "videoHost": "",
       "videoPoster": ""
     },
     {
@@ -153,6 +163,7 @@
       "audio": "https://api.riverside.com/hosting-analytics/media/416def59a018677e3f2cef7b9fe78e5a9721d09830bfd2a1d9b73edcd6f9dd69/eyJlcGlzb2RlSWQiOiJlY2M2OGQ2YS1jMjk2LTQ1MTctOWRjZS1mM2YwOTI3OWU4YjUiLCJwb2RjYXN0SWQiOiIxMjEyYmQ4OC00ZWY3LTQ2N2YtOTc4OS1iNTUzYTE1MmRhYmQiLCJhY2NvdW50SWQiOiI2YWIyYzhkN2U0NTRjZGFmYjEyNzRjMTgiLCJwYXRoIjoibWVkaWEvY2xpcHMvNmFjZmMyNjdkYjU1Nzg4MGNlY2U4OGJlL2JvYmJ5LWhpY2tzcy1zdHVkaW8taWJ4Z2QtMjAyNi0xMC0xNF9fMTctNTYtNTUubXAzIn0=.mp3",
       "peaksFile": "peaks/ep03-ai-debt-bomb-inside-life-insurance.json",
       "video": "",
+      "videoHost": "",
       "videoPoster": ""
     },
     {
@@ -167,6 +178,7 @@
       "audio": "https://api.riverside.com/hosting-analytics/media/9f6efabc024f415c30828ade0dc9216128a3ff1b36a77f48794d87e60ac4b626/eyJlcGlzb2RlSWQiOiJiZmI0NDZlZS00ZTIwLTQyZTYtYWVmYy0yNTUwZGJmNzgzOWMiLCJwb2RjYXN0SWQiOiIxMjEyYmQ4OC00ZWY3LTQ2N2YtOTc4OS1iNTUzYTE1MmRhYmQiLCJhY2NvdW50SWQiOiI2YWIyYzhkN2U0NTRjZGFmYjEyNzRjMTgiLCJwYXRoIjoibWVkaWEvY2xpcHMvNmFjNjRhYmM5ZjMyNmQxZjI1MjgwYjI3L2JvYmJ5LWhpY2tzcy1zdHVkaW8taWJ4Z2QtMjAyNi0xMC03X18xMy0zNy00Mi5tcDMifQ==.mp3",
       "peaksFile": "peaks/ep02-china-dumps-us-treasuries-for-gold.json",
       "video": "",
+      "videoHost": "",
       "videoPoster": ""
     },
     {
@@ -181,6 +193,7 @@
       "audio": "https://api.riverside.com/hosting-analytics/media/70def73734a954fbf97198a86d64cf195f1d9046d34a60a122869f04c1d87b62/eyJlcGlzb2RlSWQiOiI3Y2Y3MTJhNy05ODQ0LTRlN2QtOTMzMC1lMzE4ZjhiZDAwMzkiLCJwb2RjYXN0SWQiOiIxMjEyYmQ4OC00ZWY3LTQ2N2YtOTc4OS1iNTUzYTE1MmRhYmQiLCJhY2NvdW50SWQiOiI2YWIyYzhkN2U0NTRjZGFmYjEyNzRjMTgiLCJwYXRoIjoibWVkaWEvY2xpcHMvNmFiYzA1N2E1MGFmNmZlMDBlZmM5MTk4L2JvYmJ5LWhpY2tzcy1zdHVkaW8taWJ4Z2QtMjAyNi05LTI5X18xOS01OC01Mi5tcDMifQ==.mp3",
       "peaksFile": "peaks/ep01-the-40-trillion-debt-bomb.json",
       "video": "",
+      "videoHost": "",
       "videoPoster": ""
     }
   ]
