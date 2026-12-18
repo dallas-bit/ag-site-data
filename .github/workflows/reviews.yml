@@ -1,0 +1,50 @@
+name: Review figures
+
+# Weekly (Mondays, 14:37 UTC): read the rating and review count Trustpilot, ConsumerAffairs and the BBB publish for
+# Advantage Gold, and Google's through the Places API when GOOGLE_PLACES_KEY is set. Writes data/reviews.json.
+# The website copies data/ daily and puts these figures, with their dates, into its pages at build time.
+# A site that cannot be read keeps its last figures and date; the run then shows red.
+
+on:
+  schedule:
+    - cron: '37 14 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh
+  cancel-in-progress: false
+
+jobs:
+  reviews:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+      - name: Read review figures
+        id: read
+        continue-on-error: true
+        run: node scripts/reviews.mjs
+        env:
+          GOOGLE_PLACES_KEY: ${{ secrets.GOOGLE_PLACES_KEY }}
+          GOOGLE_PLACE_ID: ${{ vars.GOOGLE_PLACE_ID }}
+      - name: Commit what changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/reviews.json
+          if git diff --cached --quiet; then echo "Nothing changed."; else
+            git commit -m "Reviews: $(date -u +'%Y-%m-%d')"
+            git pull --rebase --autostash origin main
+            git push
+          fi
+      - name: Report failures
+        if: steps.read.outcome == 'failure'
+        run: |
+          echo "::error::One or more review sites could not be read; their last figures were kept. See the Read step's warnings."
+          exit 1

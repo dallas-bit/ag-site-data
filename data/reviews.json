@@ -1,0 +1,9 @@
+{
+  "checked": "2026-12-18",
+  "sources": {
+    "trustpilot": { "rating": 4.8, "count": 1976, "five_star_pct": 97, "as_of": "2026-12-18", "url": "https://www.trustpilot.com/review/advantagegold.com" },
+    "consumeraffairs": { "rating": 5.0, "count": 487, "as_of": "2026-12-18", "url": "https://www.consumeraffairs.com/finance/advantage-gold.html" },
+    "bbb": { "rating": 4.78, "count": 60, "grade": "A+", "as_of": "2026-12-18", "url": "https://www.bbb.org/us/tx/austin/profile/precious-metal-dealers/advantage-gold-llc-0825-1000218426/customer-reviews" },
+    "google": { "rating": 4.9, "count": 1007, "as_of": "2026-12-18", "note": "Google Business Profile, screenshot from Chase" }
+  }
+}
