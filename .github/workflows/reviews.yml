@@ -17,7 +17,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: refresh
+  group: reviews
   cancel-in-progress: false
 
 jobs:
