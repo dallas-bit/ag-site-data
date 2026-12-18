@@ -1,9 +1,9 @@
 name: Review figures
 
-# Weekly (Mondays, 14:37 UTC): read the rating and review count Trustpilot, ConsumerAffairs and the BBB publish for
-# Advantage Gold, and Google's through the Places API when GOOGLE_PLACES_KEY is set. Writes data/reviews.json.
+# Weekly (Mondays, 14:37 UTC): Google's rating and review count through the Places API, once the repository secret
+# GOOGLE_PLACES_KEY is set (without it nothing changes). Trustpilot, ConsumerAffairs and the BBB refuse automated
+# readers; their figures are written to data/reviews.json by the scheduled task "AG review figures" (Dallas's Chrome).
 # The website copies data/ daily and puts these figures, with their dates, into its pages at build time.
-# A site that cannot be read keeps its last figures and date; the run then shows red.
 
 on:
   schedule:
@@ -49,5 +49,5 @@ jobs:
       - name: Report failures
         if: steps.read.outcome == 'failure'
         run: |
-          echo "::error::One or more review sites could not be read; their last figures were kept. See the Read step's warnings."
+          echo "::error::Google's figures could not be read; the last ones were kept. See the Read step."
           exit 1
