@@ -1,6 +1,21 @@
 {
-  "synced": "2026-12-15T17:53:55.715Z",
+  "synced": "2026-12-23T19:24:18.189Z",
   "episodes": [
+    {
+      "guid": "cb97852b-1373-49b5-8354-b6f45757cde2",
+      "slug": "145-secret-bank-mergers-ai-cyberattacks-the-tokenization-trap-explained",
+      "title": "145 Secret Bank Mergers, AI Cyberattacks & The Tokenization Trap Explained",
+      "episode": 14,
+      "published": "2026-12-23T18:32:28.000Z",
+      "duration": 1288,
+      "transcript": "https://hosting-media.riverside.com/media/podcasts/1212bd88-4ef7-467f-9789-b553a152dabd/episodes/cb97852b-1373-49b5-8354-b6f45757cde2/transcripts/b3b73421-1fa9-4548-8467-4562c1e17c5f.txt",
+      "transcriptFile": "transcripts/ep14-145-secret-bank-mergers-ai-cyberattacks-the-tokenization-trap-explained.txt",
+      "audio": "https://api.riverside.com/hosting-analytics/media/a8b0c930d826b80c09eebc498407e4ce3fe44586a424fd31b329917a80e35023/eyJlcGlzb2RlSWQiOiJjYjk3ODUyYi0xMzczLTQ5YjUtODM1NC1iNmY0NTc1N2NkZTIiLCJwb2RjYXN0SWQiOiIxMjEyYmQ4OC00ZWY3LTQ2N2YtOTc4OS1iNTUzYTE1MmRhYmQiLCJhY2NvdW50SWQiOiI2YWIyYzhkN2U0NTRjZGFmYjEyNzRjMTgiLCJwYXRoIjoibWVkaWEvY2xpcHMvNmIyYzEwNDVlODhkMGNmYzhiNjFkNmY2L2JvYmJ5LWhpY2tzcy1zdHVkaW8taWJ4Z2QtMjAyNi0xMi0yM19fMTgtMTctNDEubXAzIn0=.mp3",
+      "peaksFile": "peaks/ep14-145-secret-bank-mergers-ai-cyberattacks-the-tokenization-trap-explained.json",
+      "video": "",
+      "videoHost": "",
+      "videoPoster": ""
+    },
     {
       "guid": "7cac6d0f-ccb8-487d-be56-298d8e1fde03",
       "slug": "cbdcs-currency-resets-the-1-trillion-debt-trap",
